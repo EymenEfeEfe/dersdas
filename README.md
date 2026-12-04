@@ -24,6 +24,7 @@ Run `vercel` from this folder to create a preview deployment. Run `vercel --prod
 ## What's interactive
 
 - Anonymous nickname profile with grade, level, teaching topics, and help topics
+- Subject choices for Biology, Physics, Science, Turkish, Math, Social Studies, History, Geography, Revolution History, Geometry, and English
 - Match and request areas start empty; this prototype contains no seeded student profiles
 - Help request board with written/audio request options; only requests created in this browser appear
 - Help request form and offer-help flow
